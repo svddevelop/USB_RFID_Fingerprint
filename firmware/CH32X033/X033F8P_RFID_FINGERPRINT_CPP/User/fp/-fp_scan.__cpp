@@ -1,0 +1,74 @@
+#include "fp_custom.h"
+
+#include "ch32x035.h"
+#include "USB/usb_cdc.h"
+
+uint8_t getFingerprintID() {
+//   uint8_t p = finger.getImage();
+//   switch (p) {
+//     case FINGERPRINT_OK:
+//       //CDC_writeLine("Image taken");
+//       break;
+//     case FINGERPRINT_NOFINGER:
+//       //CDC_writeLine("No finger detected");
+//       return p;
+//     case FINGERPRINT_PACKETRECIEVEERR:
+//       CDC_writeLine("Communication error");
+//       return p;
+//     case FINGERPRINT_IMAGEFAIL:
+//       CDC_writeLine("Imaging error");
+//       return p;
+//     default:
+//       //CDC_writeLine("Unknown error");
+//       return p;
+//   }
+
+//   // OK success!
+
+//   p = finger.image2Tz();
+//   switch (p) {
+//     case FINGERPRINT_OK:
+//       CDC_writeLine("Image converted");
+//       break;
+//     case FINGERPRINT_IMAGEMESS:
+//       CDC_writeLine("Image too messy");
+//       return p;
+//     case FINGERPRINT_PACKETRECIEVEERR:
+//       CDC_writeLine("Communication error");
+//       return p;
+//     case FINGERPRINT_FEATUREFAIL:
+//       CDC_writeLine("Could not find fingerprint features");
+//       return p;
+//     case FINGERPRINT_INVALIDIMAGE:
+//       CDC_writeLine("Could not find fingerprint features");
+//       return p;
+//     default:
+//       //CDC_writeLine("Unknown error");
+//       return p;
+//   }
+
+//   // OK converted!
+//   p = finger.fingerSearch();
+//   if (p == FINGERPRINT_OK) {
+//     //CDC_writeLine("Found a print match!");
+//   } else if (p == FINGERPRINT_PACKETRECIEVEERR) {
+//     CDC_writeLine("Communication error");
+//     return p;
+//   } else if (p == FINGERPRINT_NOTFOUND) {
+//     //CDC_writeLine("Did not find a match");
+//     return p;
+//   } else {
+//     //CDC_writeLine("Unknown error");
+//     return p;
+//   }
+
+//   // found a match!
+//   CDC_writeString("Found ID #"); CDC_writeDec(finger.fingerID);
+//   CDC_writeString(" with confidence of "); CDC_writeDec(finger.confidence);
+//   CDC_flush();
+
+//   return finger.fingerID;
+}
+
+// returns -1 if failed, otherwise returns ID #
+

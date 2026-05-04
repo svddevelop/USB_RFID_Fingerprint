@@ -1,0 +1,29 @@
+#include "fp_custom.h"
+
+#include "ch32x035.h"
+#include "USB/usb_cdc.h"
+
+
+
+//__code char c_msg_[] =     "";
+//__code char c_msg_[] =     "";
+
+
+
+void ep_enroll_loop()                     // run over and over again
+{
+  // CDC_writeLine("Ready to enroll a fingerprint!");
+  // CDC_writeLine("Please type in the ID # (from 1 to 127) you want to save this finger as...");
+
+  // //id = readnumber();  <=== HIER MUSS ID SEIN !!!!!!
+
+  // if (fp_slot_id == 0) {// ID #0 not allowed, try again!
+  //    return;
+  // }
+  // CDC_writeString("Enrolling ID #");
+  // CDC_writeDec(fp_slot_id);
+
+  // //while (!  getFingerprintEnroll() );
+  // getFingerprintEnroll();
+}
+
