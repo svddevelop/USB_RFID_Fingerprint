@@ -50,6 +50,9 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+*backup*
+*.bkp*
+*.log*
 
 # debug information files
 *.dwo
